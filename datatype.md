@@ -73,6 +73,7 @@ Multiline selectable, and it should meetup validation rules.
 
 A datatype also followes [[instance composition rule]] of types, which essentially allows inheritance.
 When it comes to preset types, i.e. `email`, `uri` inherits from `string`.
+
 Inheritance among the properties would follow :
 - `name` does NOT inherited since it is identification property
 - `basistype` sets inheritance target, thus NOT inherited.
@@ -81,6 +82,4 @@ Inheritance among the properties would follow :
 - `items` FOLLOWS inheritance rule
 - `samples` FOLLOWS inheritance rule, but it will neglects does not meets validation rules.
 - `validation` does NOT overrides, it rather multiplicates as cascading rulesets.
-
-
 
