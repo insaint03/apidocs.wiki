@@ -12,6 +12,8 @@ A Template is a hierarchical building block.
 
 ### request
 
+HTTP request properties that composed by [[request]] format.
+
 ### response
 
 ## inheritance
