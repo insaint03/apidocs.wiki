@@ -26,6 +26,8 @@ Will build up datatype hierarchy tree as:
   - uuid
     - user_id
 
+refer #inheritance
+
 ### origin / origintype
 (derivative) is primary datatype for the definition. i.e. `boolean`, `string`, `array`, `object`. Not directly settable, derived by its basistype.
 For instance, origin type of `user_id` will be `string`.
