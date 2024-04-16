@@ -77,11 +77,11 @@ A datatype also followes [[instance composition rule]] of types, which essential
 When it comes to preset types, i.e. `email`, `uri` inherits from `string`.
 
 Inheritance among the properties would follow :
-- `name` does NOT inherited since it is identification property
-- `basistype` sets inheritance target, thus NOT inherited.
-- `origin` does NOT inherited technically, BUT PRESERVED by hierarchical derivaiation
-- `description` FOLLOWS inheritance rule
-- `items` FOLLOWS inheritance rule
-- `samples` FOLLOWS inheritance rule, but it will neglects does not meets validation rules.
-- `validation` does NOT overrides, it rather multiplicates as cascading rulesets.
+- [ ] `name` does NOT inherited since it is identification property
+- [ ] `basistype` sets inheritance target, thus NOT inherited.
+- [ ] `origin` does NOT inherited technically, BUT PRESERVED by hierarchical derivaiation
+- [x] _`description`_ FOLLOWS inheritance rule
+- [x] _`items`_ FOLLOWS inheritance rule
+- [x] _`samples`_ FOLLOWS inheritance rule, but it will neglects does not meets validation rules.
+- [ ] `validation` does NOT overrides, it rather multiplicates as cascading rulesets.
 
