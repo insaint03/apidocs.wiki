@@ -14,3 +14,4 @@ A Template is a hierarchical building block.
 
 ### response
 
+## inheritance
